@@ -18,16 +18,15 @@
     "isolatedModules": true,
     "jsx": "react-jsx",
     "incremental": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./app/*"]
+    },
     "plugins": [
       {
         "name": "next"
       }
-    ],
-    "paths": {
-      "@/*": ["./src/*"],
-      "@components/*": ["./src/components/*"],
-      "@utils/*": ["./src/utils/*"]
-    }
+    ]
   },
   "include": [
     "next-env.d.ts",
@@ -35,6 +34,7 @@
     "**/*.tsx",
     ".next/types/**/*.ts",
     "**/*.mts",
+    "**/*.mjs",
     ".next/dev/types/**/*.ts"
   ],
   "exclude": ["node_modules"]
