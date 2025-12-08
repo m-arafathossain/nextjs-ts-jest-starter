@@ -18,9 +18,9 @@
     "isolatedModules": true,
     "jsx": "react-jsx",
     "incremental": true,
-    "baseUrl": ".",
+    "baseUrl": "./src",
     "paths": {
-      "@/*": ["./app/*"]
+      "@/*": ["app/*"]
     },
     "plugins": [
       {
