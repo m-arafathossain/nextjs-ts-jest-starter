@@ -20,7 +20,10 @@
     "incremental": true,
     "baseUrl": "./src",
     "paths": {
-      "@/*": ["app/*"]
+      "@/*": ["*"],
+      "@/app/*": ["app/*"],
+      "@/components/*": ["components/*"],
+      "@/lib/*": ["lib/*"]
     },
     "plugins": [
       {

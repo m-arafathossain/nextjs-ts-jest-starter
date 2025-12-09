@@ -17,9 +17,9 @@ export default function Home() {
             Welcome to Next.js project with Jest testing.
           </h1>
           <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            This starter includes Next.js, TypeScript, Tailwind CSS, ESLint, Prettier, Git hooks and
-            Jest for a complete development setup. Start building amazing features and deploy with
-            confidence.
+            This starter includes Next.js, TypeScript, Tailwind CSS, ESLint, Prettier, Git hooks, T3
+            env validation and Jest for a complete development setup. Start building amazing
+            features and deploy with confidence.
           </p>
         </div>
         <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
